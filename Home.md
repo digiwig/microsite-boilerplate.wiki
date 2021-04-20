@@ -1,1 +1,4 @@
-Welcome to the microsite-boilerplate wiki!
+npm install
+
+gulp watch - for development
+gulp ready - for production
